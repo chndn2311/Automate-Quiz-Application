@@ -1,0 +1,50 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #4e73df, #1cc88a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    width: 520px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #4e73df;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 6px;
+}
+
+.hidden { display: none; }
+
+#options button {
+    display: block;
+    margin: 8px auto;
+    width: 85%;
+}
+
+.timer-bar {
+    background: #ddd;
+    height: 10px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+#timerFill {
+    height: 10px;
+    width: 100%;
+    background: red;
+    border-radius: 10px;
+}

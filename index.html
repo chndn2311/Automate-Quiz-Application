@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>🧠 Smart Quiz Application</h1>
+
+    <div id="setup">
+        <label>Category:</label>
+        <select id="category">
+            <option value="math">Math</option>
+            <option value="gk">General Knowledge</option>
+        </select>
+
+        <label>Difficulty:</label>
+        <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <button onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <div id="quiz" class="hidden">
+        <div class="top-bar">
+            <span id="progress"></span>
+            <div class="timer-bar"><div id="timerFill"></div></div>
+        </div>
+
+        <h2 id="question"></h2>
+        <div id="options"></div>
+
+        <button onclick="nextQuestion()">Next</button>
+        <button onclick="submitQuiz()" id="submitBtn">Submit Quiz</button>
+    </div>
+
+    <div id="result" class="hidden">
+        <h2>Quiz Result Analysis</h2>
+        <p id="scoreText"></p>
+        <p id="correctText"></p>
+        <p id="wrongText"></p>
+        <canvas id="chart"></canvas>
+        <button onclick="location.reload()">Restart</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
